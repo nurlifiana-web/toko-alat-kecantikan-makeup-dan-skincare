@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FAF7F2"/>
+    <stop offset="1" stop-color="#F3EDE5"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.42" r="0.5">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.7"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<rect width="600" height="600" fill="url(#glow)"/>
+
+<rect x='230' y='180' width='140' height='240' rx='16' fill='#ffffff' stroke='#D9C3A5' stroke-width='2'/>
+<rect x='230' y='180' width='140' height='60' rx='16' fill='#702D3B'/>
+<circle cx='300' cy='210' r='20' fill='#D9C3A5'/>
+<rect x='255' y='290' width='90' height='90' rx='8' fill='#F3EDE5'/>
+<text x='300' y='330' font-family='Georgia,serif' font-size='15' fill='#702D3B' text-anchor='middle'>Hydra</text>
+<text x='300' y='352' font-family='Arial,sans-serif' font-size='10' fill='#81777A' text-anchor='middle' letter-spacing='2'>MOISTURIZER</text>
+<text x='300' y='465' font-family='Arial,sans-serif' font-size='12' fill='#81777A' text-anchor='middle' letter-spacing='3'>DAILY CARE</text>
+</svg>

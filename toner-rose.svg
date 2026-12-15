@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FAF7F2"/>
+    <stop offset="1" stop-color="#F3EDE5"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.42" r="0.5">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.7"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<rect width="600" height="600" fill="url(#glow)"/>
+
+<rect x='255' y='150' width='90' height='50' rx='8' fill='#51202D'/>
+<rect x='275' y='110' width='50' height='50' fill='#702D3B'/>
+<rect x='235' y='200' width='130' height='230' rx='12' fill='#ffffff' stroke='#D9C3A5' stroke-width='2'/>
+<rect x='255' y='300' width='90' height='110' rx='6' fill='#C58B91' opacity='0.4'/>
+<text x='300' y='350' font-family='Georgia,serif' font-size='14' fill='#702D3B' text-anchor='middle'>Rose Mist</text>
+<text x='300' y='470' font-family='Arial,sans-serif' font-size='12' fill='#81777A' text-anchor='middle' letter-spacing='3'>FACIAL TONER</text>
+</svg>

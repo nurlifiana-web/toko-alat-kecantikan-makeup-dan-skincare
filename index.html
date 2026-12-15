@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alya's Beauty - Butik beauty premium. Makeup, skincare, facial care, dan aksesori kecantikan pilihan untuk merayakan kepercayaan diri Anda.">
+  <title>Alya's Beauty — Discover Your Beauty, Elevate Your Confidence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =================== HEADER =================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="site-logo" aria-label="Alya's Beauty">
+        <span class="logo-text">Alya's <em>Beauty</em></span>
+      </a>
+      <nav id="main-nav" aria-label="Navigasi utama">
+        <a href="#home">Beranda</a>
+        <a href="#shop">Belanja</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#contact">Kontak</a>
+        <a href="admin.html" class="btn btn-ghost btn-sm" style="margin-left:8px">Admin</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-trigger" aria-label="Lihat keranjang">
+          <span class="cart-icon" aria-hidden="true">&#128722;</span>
+          <span class="cart-count">0</span>
+        </button>
+        <a href="#shop" class="btn btn-primary btn-sm cart-trigger-hide">Shop Now</a>
+        <button id="nav-toggle" aria-label="Buka menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =================== HOME PAGE =================== -->
+  <main id="page-home" class="page">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">Premium Beauty Boutique</span>
+          <h1>Discover Your Beauty, <em>Elevate</em> Your Confidence.</h1>
+          <p class="sub">Jelajahi makeup dan skincare premium pilihan untuk melengkapi rutinitas kecantikan Anda. Temukan favorit Anda dan rayakan versi terbaik diri bersama Alya's Beauty.</p>
+          <div class="hero-cta">
+            <a href="#shop" class="btn btn-primary btn-lg">Explore Collection</a>
+            <a href="#about" class="btn btn-ghost btn-lg">Tentang Kami</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><div class="num-big">120+</div><div class="lbl">Produk Pilihan</div></div>
+            <div class="hero-stat"><div class="num-big">5K+</div><div class="lbl">Pelanggan Puas</div></div>
+            <div class="hero-stat"><div class="num-big">4.9&#9733;</div><div class="lbl">Rating Rata-rata</div></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/images/hero-beauty.svg" alt="Koleksi produk kecantikan Alya's Beauty" width="460" height="460">
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo bar -->
+    <div class="promo-bar">
+      <strong>Promo Akhir Tahun</strong> &middot; Gratis ongkir untuk pembelian di atas Rp500.000 &middot; Berlaku selama persediaan masih ada
+    </div>
+
+    <!-- Featured categories -->
+    <section class="section" id="featured-categories">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Koleksi</span>
+          <h2>Kategori Pilihan</h2>
+          <p>Temukan rutinitas kecantikan Anda di setiap kategori yang dikurasi dengan cermat.</p>
+        </div>
+        <div id="featured-categories-grid" class="category-grid"></div>
+      </div>
+    </section>
+
+    <!-- Featured products -->
+    <section class="section" id="featured-products" style="background: var(--cream);">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Pilihan Kurator</span>
+          <h2>Produk Unggulan</h2>
+          <p>Item paling dicari di Alya's Beauty bulan ini.</p>
+        </div>
+        <div id="featured-products-grid" class="product-grid"></div>
+        <div style="text-align:center; margin-top: 32px;">
+          <a href="#shop" class="btn btn-primary">Lihat Semua Produk</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand intro -->
+    <section class="brand-intro section">
+      <div class="container">
+        <div>
+          <span class="eyebrow" style="color: var(--champagne);">Tentang Alya's Beauty</span>
+          <h2>Destinasi Beauty Premium untuk Wanita Modern</h2>
+          <p>Alya's Beauty lahir dari kecintaan pada kecantikan yang otentik. Kami memilih setiap produk dengan teliti — dari formula skincare yang efektif hingga makeup yang menonjolkan keunikan setiap wajah. Setiap item di rak kami adalah perpaduan kualitas, estetika, dan harga yang jujur.</p>
+          <div class="pillars">
+            <div class="pillar">
+              <h4>Dikurasi dengan Hati</h4>
+              <p>Hanya produk teruji yang kami percaya layak menemani rutinitas Anda.</p>
+            </div>
+            <div class="pillar">
+              <h4>Kualitas Premium</h4>
+              <p>Bahan bermutu dengan formula yang aman dan hasil yang terbukti.</p>
+            </div>
+            <div class="pillar">
+              <h4>Harga Jujur</h4>
+              <p>Produk premium mulai Rp100.000 dengan transparansi penuh.</p>
+            </div>
+            <div class="pillar">
+              <h4>Pelayanan Peduli</h4>
+              <p>Tim kami siap membantu Anda menemukan produk yang tepat.</p>
+            </div>
+          </div>
+        </div>
+        <div class="media">
+          <img src="assets/images/moisturizer-hydra.svg" alt="Produk unggulan Alya's Beauty" width="500" height="500">
+        </div>
+      </div>
+    </section>
+
+    <!-- Best sellers -->
+    <section class="section" id="bestsellers">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Paling Laris</span>
+          <h2>Best Sellers</h2>
+          <p>Produk favorit yang terus dicari pelanggan kami.</p>
+        </div>
+        <div id="bestsellers-grid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- New arrivals -->
+    <section class="section" id="new-arrivals" style="background: var(--cream);">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Baru Tiba</span>
+          <h2>New Arrivals</h2>
+          <p>Penemuan terbaru untuk memperkaya koleksi beauty Anda.</p>
+        </div>
+        <div id="newarrivals-grid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Kata Pelanggan</span>
+          <h2>Cerita Mereka</h2>
+          <p>Beberapa pengalaman pelanggan dengan produk Alya's Beauty.</p>
+        </div>
+        <div id="testimonials-grid" class="testimonials-grid"></div>
+        <p class="demo-label">Konten testimoni ini adalah demonstrasi untuk tujuan ilustrasi.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =================== SHOP / CATALOG PAGE =================== -->
+  <main id="page-shop" class="page" hidden>
+    <section class="section">
+      <div class="container">
+        <div class="section-head" style="text-align:left; margin-left:0; margin-right:0;">
+          <span class="eyebrow">Katalog</span>
+          <h2>Semua Produk</h2>
+          <p>Jelajahi koleksi lengkap makeup, skincare, facial care, dan aksesori beauty pilihan.</p>
+        </div>
+        <div class="catalog-toolbar">
+          <input type="search" id="catalog-search" class="input" placeholder="Cari produk atau brand...">
+          <select id="catalog-category" aria-label="Filter kategori">
+            <option value="All">Semua Kategori</option>
+            <option value="Makeup">Makeup</option>
+            <option value="Skincare">Skincare</option>
+            <option value="Facial Care">Facial Care</option>
+            <option value="Beauty Accessories">Beauty Accessories</option>
+            <option value="Other Beauty Products">Produk Lainnya</option>
+          </select>
+          <select id="catalog-sort" aria-label="Urutkan">
+            <option value="popularity">Urutkan: Popularitas</option>
+            <option value="price-asc">Harga Terendah</option>
+            <option value="price-desc">Harga Tertinggi</option>
+            <option value="name">Nama (A-Z)</option>
+          </select>
+        </div>
+        <p id="catalog-count" class="catalog-count"></p>
+        <div id="catalog-grid" class="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =================== PRODUCT DETAIL PAGE =================== -->
+  <main id="page-product" class="page" hidden>
+    <div class="container">
+      <div id="product-detail-page"></div>
+    </div>
+  </main>
+
+  <!-- =================== CHECKOUT PAGE =================== -->
+  <main id="page-checkout" class="page" hidden>
+    <div class="container">
+      <div class="page-hero">
+        <span class="eyebrow" style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--rose);">Checkout</span>
+        <h1>Selesaikan Pesanan Anda</h1>
+      </div>
+      <div id="checkout-page"></div>
+    </div>
+  </main>
+
+  <!-- =================== ABOUT PAGE =================== -->
+  <main id="page-about" class="page" hidden>
+    <div class="container">
+      <div class="page-hero">
+        <span class="eyebrow" style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--rose);">Tentang Kami</span>
+        <h1>Kecantikan yang Berarti</h1>
+        <p>Alya's Beauty adalah butik beauty yang merayakan keunikan setiap wanita melalui produk pilihan.</p>
+      </div>
+      <div class="about-grid">
+        <div class="media">
+          <img src="assets/images/serum-glow.svg" alt="Produk Alya's Beauty" width="500" height="500">
+        </div>
+        <div>
+          <h2>Kisah Alya's Beauty</h2>
+          <p>Berawal dari kecintaan pemiliknya terhadap dunia kecantikan, Alya's Beauty hadir untuk menjawab kebutuhan wanita Indonesia akan produk beauty premium yang berkualitas namun tetap terjangkau. Kami percaya kecantikan bukan tentang standar tertentu — melainkan tentang merayakan versi terbaik diri sendiri.</p>
+          <p>Setiap produk di rak kami melewati seleksi ketat: dari kualitas bahan, efektivitas formula, hingga pengalaman membuka kemasannya. Kami hanya menjual produk yang kami sendiri percaya dan gunakan.</p>
+          <div class="about-values">
+            <div class="about-value">
+              <h4>Kurasi</h4>
+              <p>Setiap produk dipilih dengan teliti oleh tim kami.</p>
+            </div>
+            <div class="about-value">
+              <h4>Kualitas</h4>
+              <p>Formula premium yang aman dan efektif.</p>
+            </div>
+            <div class="about-value">
+              <h4>Kepercayaan</h4>
+              <p>Transparansi harga dan informasi produk.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- =================== CONTACT PAGE =================== -->
+  <main id="page-contact" class="page" hidden>
+    <div class="container">
+      <div class="page-hero">
+        <span class="eyebrow" style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--rose);">Kontak</span>
+        <h1>Hubungi Kami</h1>
+        <p>Punya pertanyaan tentang produk atau pesanan? Tim kami siap membantu.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Informasi Kontak</h3>
+          <p><strong>Alamat:</strong><br>Jl. Beauty Plaza No. 17, Jakarta Selatan, Indonesia</p>
+          <p><strong>Telepon:</strong><br>+62 21 5555 1717</p>
+          <p><strong>Email:</strong><br>hello@alyasbeauty.id</p>
+          <p><strong>Jam Operasional:</strong><br>Senin - Sabtu, 09.00 - 20.00 WIB</p>
+          <p style="font-size:13px;color:var(--muted);margin-top:18px;">Alya's Beauty adalah merek demonstrasi. Informasi kontak di atas bersifat ilustratif.</p>
+        </div>
+        <form class="contact-form" onsubmit="event.preventDefault(); Utils.toast('Pesan Anda terkirim (demo). Terima kasih!', 'success'); this.reset();">
+          <h3>Kirim Pesan</h3>
+          <div class="form-field">
+            <label for="cf-name">Nama</label>
+            <input type="text" id="cf-name" required>
+          </div>
+          <div class="form-field">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" required>
+          </div>
+          <div class="form-field">
+            <label for="cf-msg">Pesan</label>
+            <textarea id="cf-msg" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Kirim Pesan</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- =================== CART DRAWER =================== -->
+  <div id="cart-overlay"></div>
+  <aside id="cart-drawer" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="cart-drawer-head">
+      <h3>Keranjang Anda</h3>
+      <button id="cart-close" aria-label="Tutup keranjang">&times;</button>
+    </div>
+    <div class="cart-drawer-body"></div>
+    <div class="cart-drawer-foot">
+      <div class="cart-totals">
+        <div class="row"><span>Subtotal</span><span class="cart-subtotal">Rp0</span></div>
+        <div class="row"><span>Ongkos Kirim</span><span class="cart-shipping">Rp0</span></div>
+        <div class="row grand"><span>Total</span><span class="cart-total">Rp0</span></div>
+      </div>
+      <button class="btn btn-primary btn-block cart-checkout-btn" disabled>Checkout</button>
+    </div>
+  </aside>
+
+  <!-- =================== FOOTER =================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-text">Alya's <em>Beauty</em></div>
+          <p>Butik beauty premium untuk wanita modern. Makeup, skincare, dan perawatan wajah pilihan untuk merayakan kepercayaan diri Anda.</p>
+          <div class="social-row">
+            <a href="#contact" aria-label="Instagram">IG</a>
+            <a href="#contact" aria-label="Facebook">FB</a>
+            <a href="#contact" aria-label="TikTok">TT</a>
+            <a href="#contact" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Belanja</h4>
+          <ul>
+            <li><a href="#shop?category=Makeup">Makeup</a></li>
+            <li><a href="#shop?category=Skincare">Skincare</a></li>
+            <li><a href="#shop?category=Facial Care">Facial Care</a></li>
+            <li><a href="#shop?category=Beauty Accessories">Aksesori</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Perusahaan</h4>
+          <ul>
+            <li><a href="#about">Tentang Kami</a></li>
+            <li><a href="#contact">Kontak</a></li>
+            <li><a href="admin.html">Admin Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h4>Kontak</h4>
+          <p>Jl. Beauty Plaza No. 17<br>Jakarta Selatan, Indonesia</p>
+          <p>+62 21 5555 1717</p>
+          <p>hello@alyasbeauty.id</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Alya's Beauty. Seluruh hak cipta dilindungi.</span>
+        <span>Dibuat sebagai proyek demonstrasi &middot; <a href="admin.html">Login Admin</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =================== SCRIPTS =================== -->
+  <script src="js/utils.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/inventory.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

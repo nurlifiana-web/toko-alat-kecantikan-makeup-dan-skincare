@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FAF7F2"/>
+    <stop offset="1" stop-color="#F3EDE5"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.42" r="0.5">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.7"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<rect width="600" height="600" fill="url(#glow)"/>
+
+<rect x='180' y='170' width='240' height='200' rx='12' fill='#702D3B'/>
+<rect x='180' y='170' width='240' height='50' rx='12' fill='#51202D'/>
+<circle cx='220' cy='280' r='24' fill='#C58B91'/>
+<circle cx='280' cy='280' r='24' fill='#D9C3A5'/>
+<circle cx='340' cy='280' r='24' fill='#E8C7CC'/>
+<circle cx='400' cy='280' r='24' fill='#A85260'/>
+<circle cx='220' cy='335' r='24' fill='#51202D'/>
+<circle cx='280' cy='335' r='24' fill='#C9A98E'/>
+<circle cx='340' cy='335' r='24' fill='#C58B91'/>
+<circle cx='400' cy='335' r='24' fill='#F3EDE5'/>
+<text x='300' y='470' font-family='Arial,sans-serif' font-size='12' fill='#81777A' text-anchor='middle' letter-spacing='3'>EYESHADOW PALETTE</text>
+</svg>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alya's Beauty Admin Dashboard - Sistem manajemen inventaris (demo).">
+  <title>Admin Dashboard — Alya's Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <!-- =================== LOGIN SCREEN =================== -->
+  <div id="login-screen" hidden>
+    <div class="login-card">
+      <div class="login-logo">
+        <div class="logo-text">Alya's <em>Beauty</em></div>
+        <p>Admin Dashboard</p>
+      </div>
+      <h2>Masuk ke Dashboard</h2>
+      <p class="login-sub">Sistem Manajemen Inventaris</p>
+      <form id="login-form" autocomplete="off">
+        <div class="form-field">
+          <label for="login-username">Username</label>
+          <input type="text" id="login-username" required autocomplete="username">
+        </div>
+        <div class="form-field">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" required autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn btn-primary">Masuk</button>
+        <p id="login-error" class="login-error"></p>
+      </form>
+      <div class="login-hint">
+        <strong>Demo credentials:</strong><br>
+        Username: <code>admin</code> &middot; Password: <code>alya2026</code><br>
+        <span style="display:block;margin-top:6px;font-size:11px;">Autentikasi berbasis localStorage — tidak aman untuk produksi.</span>
+      </div>
+      <p style="text-align:center; margin-top:18px;">
+        <a href="index.html">&larr; Kembali ke Toko</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- =================== APP SHELL =================== -->
+  <div id="app-shell" hidden>
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <div class="sidebar-head">
+        <div class="logo-text">Alya's <em>Beauty</em></div>
+        <div class="tag">Inventory Admin</div>
+      </div>
+      <nav id="sidebar-nav" aria-label="Navigasi admin">
+        <button class="nav-item active" data-section="dashboard">
+          <span class="nav-icon">&#9632;</span> Dashboard
+        </button>
+        <button class="nav-item" data-section="products">
+          <span class="nav-icon">&#9635;</span> Manajemen Produk
+        </button>
+        <button class="nav-item" data-section="stock-in">
+          <span class="nav-icon">&#8595;</span> Barang Masuk
+        </button>
+        <button class="nav-item" data-section="stock-out">
+          <span class="nav-icon">&#8593;</span> Barang Keluar
+        </button>
+        <button class="nav-item" data-section="suppliers">
+          <span class="nav-icon">&#9670;</span> Supplier
+        </button>
+        <button class="nav-item" data-section="history">
+          <span class="nav-icon">&#9776;</span> Riwayat Inventaris
+        </button>
+        <button class="nav-item" data-section="reports">
+          <span class="nav-icon">&#9638;</span> Laporan
+        </button>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="admin-name">Administrator</div>
+        <div class="admin-role">Demo Session</div>
+        <button id="logout-btn">Keluar</button>
+      </div>
+    </aside>
+
+    <!-- Main area -->
+    <div id="main-area">
+      <header class="topbar">
+        <button id="sidebar-toggle" aria-label="Buka menu">&#9776;</button>
+        <h1 id="section-title">Dashboard</h1>
+        <div class="topbar-right">
+          <a href="index.html" class="store-link" target="_blank">&rarr; Lihat Toko</a>
+        </div>
+      </header>
+      <div class="content">
+        <!-- Dashboard -->
+        <section id="section-dashboard">
+          <div id="dash-cards"></div>
+          <div id="dash-inventory-value"></div>
+          <div class="dash-grid">
+            <div class="card">
+              <div class="card-head">
+                <h3>Aktivitas Inventaris 14 Hari</h3>
+                <span class="sub">Barang masuk vs keluar</span>
+              </div>
+              <canvas id="activity-chart" aria-label="Grafik aktivitas inventaris"></canvas>
+            </div>
+            <div class="card">
+              <div class="card-head">
+                <h3>Notifikasi Stok</h3>
+                <span class="sub">Stok menipis &amp; habis</span>
+              </div>
+              <div id="dash-lowstock"></div>
+            </div>
+          </div>
+          <div class="dash-grid-2">
+            <div class="card">
+              <div class="card-head">
+                <h3>Transaksi Terbaru</h3>
+                <span class="sub">8 transaksi terakhir</span>
+              </div>
+              <div id="dash-recent"></div>
+            </div>
+            <div class="card">
+              <div class="card-head">
+                <h3>Ringkasan Inventaris</h3>
+                <span class="sub">Status stok produk</span>
+              </div>
+              <div id="dash-status-summary"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="section-products" hidden></section>
+        <section id="section-stock-in" hidden></section>
+        <section id="section-stock-out" hidden></section>
+        <section id="section-suppliers" hidden></section>
+        <section id="section-history" hidden></section>
+        <section id="section-reports" hidden></section>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================== SCRIPTS =================== -->
+  <script src="js/utils.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/inventory.js"></script>
+  <script src="js/reports.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
